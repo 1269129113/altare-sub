@@ -1,0 +1,80 @@
+{
+  "name": "Poki",
+  "identifier": "nz.zheha.poki.source",
+  "subtitle": "Let an AI agent use your iPhone, with your approval.",
+  "description": "Poki IPA source, mirrored from the official GitHub releases of JosssphZhou/poki.",
+  "iconURL": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-icon.png",
+  "website": "https://github.com/JosssphZhou/poki",
+  "tintColor": "#2084FD",
+  "sourceURL": "https://raw.githubusercontent.com/1269129113/altare-sub/main/poki-source.json",
+  "apps": [
+    {
+      "name": "Poki",
+      "bundleIdentifier": "nz.zheha.poki",
+      "developerName": "Poki",
+      "subtitle": "Your iPhone, for your AI agent.",
+      "localizedDescription": "Pairs with the phone it runs on, keeps the runner up, carries MCP requests through the relay, and asks you on the Lock Screen before payments, deletes, messages and passwords.",
+      "iconURL": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-icon.png",
+      "tintColor": "#2084FD",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.5.4",
+          "buildVersion": "3043",
+          "date": "2026-12-09T14:52:07Z",
+          "localizedDescription": "Poki v0.5.4 Beta 1",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+          "size": 155268802,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.3",
+          "buildVersion": "2994",
+          "date": "2026-12-07T09:16:52Z",
+          "localizedDescription": "Poki v0.5.3",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
+          "size": 154916597,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.2",
+          "buildVersion": "2927",
+          "date": "2026-11-29T12:00:10Z",
+          "localizedDescription": "Poki v0.5.2",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
+          "size": 140147067,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.1",
+          "buildVersion": "2912",
+          "date": "2026-11-27T05:36:09Z",
+          "localizedDescription": "Poki v0.5.1",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.1/Poki-external-0.5.1-2912.ipa",
+          "size": 139662091,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.0",
+          "buildVersion": "2500",
+          "date": "2026-11-24T10:29:25Z",
+          "localizedDescription": "Poki v0.5.0 Beta 1",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.0-beta.1/Poki-external-0.5.0-2500.ipa",
+          "size": 127076289,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Poki talks to this iPhone's own developer services to start the runner.",
+          "NSUserNotificationsUsageDescription": "Poki asks you before sensitive actions."
+        }
+      }
+    }
+  ],
+  "news": []
+}
